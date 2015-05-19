@@ -2,7 +2,7 @@
 
 #### Installing the koco generator (Yeoman) & dependencies
 
-See [generator-koco home page](https://github.com/cbcrc/generator-koco#pre-requisites)
+See [generator-koco home page (pre-requisites)](https://github.com/cbcrc/generator-koco#pre-requisites)
 
 #### Before you start
 
