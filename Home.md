@@ -1,10 +1,10 @@
-### Developer's guide to the koco
+## Developer's guide to the koco
 
-##### Installing the koco generator (Yeoman) & dependencies
+#### Installing the koco generator (Yeoman) & dependencies
 
 See [generator-koco home page](https://github.com/cbcrc/generator-koco#pre-requisites)
 
-##### Before you start
+#### Before you start
 
 Make sure that the project is up and running by typing this in the system console (terminal/command line tool) inside your koco project folder:
 
@@ -12,7 +12,7 @@ Make sure that the project is up and running by typing this in the system consol
 
 This will open your app in a new browser window. Make sure there is no error in the browser console (Developer Tools).
 
-##### Let's get started
+#### Let's get started
 
  1. [Creating your first page](https://github.com/cbcrc/generator-koco/wiki/Creating-your-first-page)
  2. [Associating a route to a page](https://github.com/cbcrc/generator-koco/wiki/Associating-a-route-to-a-page)
